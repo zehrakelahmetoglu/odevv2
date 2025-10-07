@@ -1,10 +1,17 @@
  🎯KEYLOGGER(EĞİTİM AMAÇLI)
 
-👉 **Proje videosunu buradan izleyebilirsiniz:** [YouTube Demo Linki](https://youtube.com/your-demo-link)
+👉 **Proje videosunu buradan izleyebilirsiniz:** [YouTube Demo Linki](https://youtu.be/yHaoYq8o1-E)
+
+++Bu video Elif Nur Günay rızası alınıp onun bilisayarından çekilmiştir.
+
+G-MAIL EKRAN GÖRÜNTÜSÜ
 
 
 
-> ⚠️ **Uyarı:** Bu proje yalnızca **ÖĞRENME VE EĞİTİM AMAÇLIDIR** İzinsiz kullanım, paylaşım veya kötüye kullanım **KESİNLİKLE YASAKTIR**. Kodun gerçek ortamlarda kullanılması önerilmez.
+
+
+UYARI
+** Bu proje yalnızca **ÖĞRENME VE EĞİTİM AMAÇLIDIR** İzinsiz kullanım, paylaşım veya kötüye kullanım **KESİNLİKLE YASAKTIR**. Kodun gerçek ortamlarda kullanılması önerilmez.
 
 ---
 
