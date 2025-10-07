@@ -2,15 +2,16 @@
 
 👉 **Proje videosunu buradan izleyebilirsiniz:** [YouTube Demo Linki](https://youtu.be/yHaoYq8o1-E)
 
-++Bu video Elif Nur Günay rızası alınıp onun bilisayarından çekilmiştir.
+++Bu video Elif Nur Günay rızası alınıp onun bilgisayarından çekilmiştir.
 
 G-MAIL EKRAN GÖRÜNTÜSÜ
 
 
+<img width="1911" height="907" alt="image" src="https://github.com/user-attachments/assets/fa8a3557-2706-4b99-9a9f-6acfa55603d8" />
 
 
 
-UYARI
+‼️UYARI
 ** Bu proje yalnızca **ÖĞRENME VE EĞİTİM AMAÇLIDIR** İzinsiz kullanım, paylaşım veya kötüye kullanım **KESİNLİKLE YASAKTIR**. Kodun gerçek ortamlarda kullanılması önerilmez.
 
 ---
